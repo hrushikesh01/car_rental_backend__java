@@ -1,0 +1,20 @@
+target/
+*.class
+*.jar
+*.war
+*.log
+logs/
+
+# Local secrets and environment configuration
+.env
+.env.*
+!.env.example
+application-local.yml
+application-local.yaml
+
+# IDE and operating-system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
